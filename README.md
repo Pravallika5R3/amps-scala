@@ -38,7 +38,7 @@ amps-scala/
 
 ## Prerequisites
 
-* **JDK** (Java 11 or 17 recommended)
+* **JDK** 
 * **Gradle** (or use the included `./gradlew` wrapper)
 * **Microsoft SQL Server** instance
 * **60East AMPS** server instance
